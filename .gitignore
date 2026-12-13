@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+reproduced*.csv
+*.olean
+*.ilean
+.lake/

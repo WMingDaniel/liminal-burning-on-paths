@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+PathGame.lean 15ab305ce6baa1660cd4e53eb6d4517443ade043d24294336b10879d98ef2e75
+'PathGame.exactTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathGame.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathGame.movesExist' depends on axioms: [propext, Classical.choice, Quot.sound]
+General.lean 0aaf5697151de018821e9d385dc996ed98731ce93d389b765bc91a72ba27fdea
+'PathGame.generalUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathGame.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathGame.exactOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathGame.evenCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathGame.proposedTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: both files compiled, all 8 dependency checks passed.
